@@ -1,0 +1,27 @@
+services:
+  api:
+    build: ./backend
+    environment:
+      SECRET_KEY: ${SECRET_KEY:-painel-comercial-docker-dev}
+      DATABASE_URL: sqlite:////data/painel.db
+      CORS_ORIGINS: http://localhost:5173,http://127.0.0.1:5173,http://localhost:8080,http://127.0.0.1:8080
+      AUTO_MIGRATE: "false"
+      RUN_SEED_ON_STARTUP: "true"
+      PORT: "8000"
+    volumes:
+      - api-data:/data
+    ports:
+      - "8010:8000"
+
+  web:
+    build:
+      context: ./frontend
+      args:
+        VITE_API_URL: ""
+    ports:
+      - "8080:80"
+    depends_on:
+      - api
+
+volumes:
+  api-data:

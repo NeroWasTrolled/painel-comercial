@@ -1,0 +1,44 @@
+{
+  "user": {
+    "username": "admin",
+    "password": "demo1234",
+    "full_name": "Gabriel Demo"
+  },
+  "goals": {
+    "weekly_amount": "15000.00",
+    "monthly_amount": "60000.00"
+  },
+  "sellers": ["Ana", "Bruno", "Carla", "Diego"],
+  "channels": [
+    "WhatsApp",
+    "Indicação",
+    "Instagram",
+    "Presencial",
+    "Telefone",
+    "Outro"
+  ],
+  "sample_sales": {
+    "days_back": 28,
+    "clients": [
+      "Padaria Aurora",
+      "Clínica Horizonte",
+      "Loja Verde",
+      "Tech Norte",
+      "Oficina Centro",
+      "Studio Lume",
+      "Mercado Bom Dia",
+      "Café da Praça",
+      "Moda Serra",
+      "Pet Amigo"
+    ],
+    "amounts": [189.9, 320.0, 450.0, 680.5, 890.0, 1200.0, 1500.0, 2100.0, 780.0, 540.0],
+    "notes": [
+      null,
+      null,
+      "Fechou após orçamento",
+      "Cliente recorrente",
+      "Desconto 5% aplicado",
+      "Pagamento via PIX"
+    ]
+  }
+}
